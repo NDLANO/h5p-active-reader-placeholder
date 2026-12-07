@@ -70,12 +70,7 @@ export default class QuestionTypeContract {
     // Not a valid xAPI value (!), but H5P uses it for reporting
     xAPIEvent.data.statement.object.definition.interactionType = 'compound';
 
-    xAPIEvent.setScoredResult(this.getScore(),
-      this.getMaxScore(),
-      this,
-      true,
-      this.getScore() === this.getMaxScore()
-    );
+    xAPIEvent.setScoredResult(this.getScore(), this.getMaxScore(), this, true, this.getScore() === this.getMaxScore());
 
     return {
       statement: xAPIEvent.data.statement,

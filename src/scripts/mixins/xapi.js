@@ -29,7 +29,8 @@ export default class XAPI {
     const xAPIEvent = this.createXAPIEventTemplate(verb);
     Util.extend(
       xAPIEvent.getVerifiedStatementValue(['object', 'definition']),
-      this.getxAPIDefinition());
+      this.getxAPIDefinition()
+    );
 
     return xAPIEvent;
   }

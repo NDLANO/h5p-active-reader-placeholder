@@ -33,7 +33,9 @@ export const sanitize = (params) => {
         arrangement: '1',
         fields: []
       }
-    }, params);
+    },
+    params
+  );
 
   // Sanitize image height limit
   sanitzedParams.placeholder.imageHeightLimit =

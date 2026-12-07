@@ -16,7 +16,8 @@ export default class ActiveReaderPlaceholder extends H5P.EventDispatcher {
     super();
 
     Util.addMixins(
-      ActiveReaderPlaceholder, [API, QuestionTypeContract, XAPI]
+      ActiveReaderPlaceholder,
+      [API, QuestionTypeContract, XAPI]
     );
 
     this.params = sanitize(params);
@@ -109,8 +110,8 @@ export default class ActiveReaderPlaceholder extends H5P.EventDispatcher {
     this.instanceWrappers[index].setDone(true);
 
     if (this.instanceWrappers.every(
-      (instanceWrapper) => instanceWrapper.isDone())
-    ) {
+      (instanceWrapper) => instanceWrapper.isDone()
+    )) {
       this.handleAllFieldsDone();
     }
   }
